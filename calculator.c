@@ -6,13 +6,13 @@
 
 int* calc_results(int* results, char** operations, unsigned kolvo_symbols)
 {
-	int result;
-	unsigned len = 0;
+    int result;
+    unsigned len = 0;
 
-    	for (unsigned i = 0; i < kolvo_symbols; i += 3)
-        {
-            char op = *operations[i + 1];
-            switch (op)
+    for (unsigned i = 0; i < kolvo_symbols; i += 3)
+    {
+        char op = *operations[i + 1];
+        switch (op)
     	{
 	    case '+':
     	        result = atoi(operations[i]) + atoi(operations[i + 2]);
@@ -38,10 +38,10 @@ int* calc_results(int* results, char** operations, unsigned kolvo_symbols)
 
 void print_results(int* results, unsigned kolvo_operations)
 {
-	    for (unsigned i = 0; i < kolvo_operations; ++i)	    
-	    {
-	        printf("Ответ №%u: %d\n", i + 1, results[i]);
-	    }
+    for (unsigned i = 0; i < kolvo_operations; ++i)	    
+    {
+        printf("Ответ №%u: %d\n", i + 1, results[i]);
+    }
 }
 
 
