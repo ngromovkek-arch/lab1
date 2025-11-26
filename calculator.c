@@ -43,3 +43,18 @@ void print_results(int* results, unsigned kolvo_operations)
 	        printf("Ответ №%u: %d\n", i + 1, results[i]);
 	    }
 }
+
+
+char* decode_result_str(int* results, char* result_str, unsigned kolvo_operations, int k)
+{
+   for (unsigned i = 0; i <= kolvo_operations; ++i)
+   {
+       if (i == kolvo_operations)
+           result_str[i] = '\0';
+
+       else
+	   result_str[i] = results[i] - k;
+   }
+
+   return result_str;
+}
